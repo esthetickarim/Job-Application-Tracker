@@ -110,15 +110,29 @@ function renderJobs(filter = "All") {
     ? jobs
     : jobs.filter(job => job.status === filter);
 
+  
+
   if (filteredJobs.length === 0) {
-    jobContainer.innerHTML = `
-      <div class="col-span-full text-center p-10 bg-base-100 rounded-2xl shadow">
-        <h3 class="text-xl font-semibold">No jobs available</h3>
-      </div>
-    `;
-    updateDashboard();
-    return;
-  }
+  jobContainer.innerHTML = `
+    <div class="col-span-full bg-base-100 rounded-2xl shadow p-10 text-center">
+
+      <img src="./B13-A4-PH-Job-Tracker/jobs.png" 
+           alt="No Jobs"
+           class="mx-auto w-20 opacity-60 mb-4" />
+
+      <h3 class="text-xl font-semibold">
+        No jobs available
+      </h3>
+
+      <p class="text-sm opacity-70 mt-2">
+        Check back soon for new job opportunities
+      </p>
+
+    </div>
+  `;
+  updateDashboard();
+  return;
+}
 
   filteredJobs.forEach(job => {
     const card = createCard(job);
