@@ -1,28 +1,28 @@
-Difference between getElementById, getElementsByClassName, and querySelector / querySelectorAll
+1) Difference between getElementById, getElementsByClassName, and querySelector / querySelectorAll
 
 getElementById()
 
-Selects one element by its ID.
-
-Returns a single element.
+  Selects one element by its ID.
+  
+  Returns a single element.
 
 getElementsByClassName()
 
-Selects elements by class name.
-
-Returns a live HTMLCollection (multiple elements).
+		Selects elements by class name.
+		
+		Returns a live HTMLCollection (multiple elements).
 
 querySelector()
 
-Selects the first matching element using CSS selectors.
-
-Returns one element.
+	Selects the first matching element using CSS selectors.
+	
+	Returns one element.
 
 querySelectorAll()
 
-Selects all matching elements using CSS selectors.
-
-Returns a NodeList (not live).
+		Selects all matching elements using CSS selectors.
+		
+		Returns a NodeList (not live).
 
 ========================================================================================================================================================
 
@@ -41,18 +41,21 @@ Insert it → appendChild() or append()
 
 
 =================================================================================================================================================================
-Event Bubbling is when an event starts from the target element and then moves upward to its parent elements.
 
-Example:
-If you click a button inside a div:
+What is Event Bubbling?
 
-First → button runs
+> Event Bubbling is when an event starts from the target element and then moves upward to its parent elements.
 
-Then → div runs
-
-Then → body runs
-
-The event moves bottom to top.
+			Example:
+			If you click a button inside a div:
+			
+			First → button runs
+			
+			Then → div runs
+			
+			Then → body runs
+			
+			The event moves bottom to top.
 
 ============================================
 
@@ -61,17 +64,17 @@ What is Event Delegation? Why is it useful?
 
 Event Delegation means adding one event listener to a parent element instead of multiple child elements.
 
-Example:
-Instead of adding click listeners to 10 buttons,
-add one listener to their parent.
-
-It is useful because:
-
-Better performance
-
-Works for dynamically added elements
-
-Cleaner code
+		Example:
+		Instead of adding click listeners to 10 buttons,
+		add one listener to their parent.
+		
+		It is useful because:
+		
+		Better performance
+		
+		Works for dynamically added elements
+		
+		Cleaner code
 
 =======================================
 
